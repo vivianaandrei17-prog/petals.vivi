@@ -528,3 +528,17 @@ select{font:400 .9rem Poppins,sans-serif;color:var(--ink);background:var(--blush
 
 .catalog-cta{margin-top:3rem}
 .catalog-cta a:not(.btn){color:var(--pink);text-decoration:underline}
+
+/* ===== mobil: loc pentru insigna „Powered by Netlify” (plan gratuit) ===== */
+@media (max-width:900px){
+  .bottom-nav{background:var(--card);left:10px;right:10px;bottom:calc(64px + env(safe-area-inset-bottom));border:1px solid var(--line);border-radius:20px;padding:.35rem .4rem;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  .chat-fab{bottom:calc(140px + env(safe-area-inset-bottom));width:54px;height:54px}
+  .chat-fab svg{width:24px}
+  .chat{bottom:calc(204px + env(safe-area-inset-bottom));max-height:calc(100vh - 240px)}
+  .to-top{bottom:calc(140px + env(safe-area-inset-bottom))}
+  .quick-contact{bottom:calc(206px + env(safe-area-inset-bottom))}
+  .compare-bar{bottom:calc(140px + env(safe-area-inset-bottom))}
+  .color-bar{bottom:calc(140px + env(safe-area-inset-bottom))}
+  .footer{padding-bottom:190px}
+  .hero h1{font-size:clamp(2.6rem,11vw,3.4rem)}
+}
