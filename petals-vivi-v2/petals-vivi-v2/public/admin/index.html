@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin Petals.vivi</title>
+<link rel="icon" href="/img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e8879f;--pink-d:#d0617f;--pink-l:#fbe3ea;--blush:#fff7f9;--ink:#3b2a31;--muted:#8a6f79;--line:#f1dbe2;--ok:#2f8f5b;--bad:#c2384f;--warn:#d68b1f;--purple:#8a4fc0}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font-family:Poppins,sans-serif;background:var(--blush);color:var(--ink);font-size:14px}
+button{font:inherit;cursor:pointer}
+.login{min-height:100vh;display:grid;place-items:center}
+.login form{background:#fff;padding:2.5rem;border-radius:20px;box-shadow:0 10px 40px rgba(208,97,127,.15);width:340px;text-align:center;display:flex;flex-direction:column;gap:1rem}
+.login img{width:90px;height:90px;border-radius:50%;margin:0 auto}
+.script{font-family:'Great Vibes',cursive;color:var(--pink-d);font-size:2.2rem;font-weight:400}
+input,select,textarea{font:inherit;padding:.6rem .8rem;border:1.5px solid var(--line);border-radius:10px;background:var(--blush);outline:none;color:var(--ink)}
+input:focus,textarea:focus{border-color:var(--pink)}
+.btn{background:var(--pink-d);color:#fff;border:0;border-radius:10px;padding:.65rem 1rem;font-weight:600}
+.btn.sm{padding:.3rem .7rem;font-size:.8rem;border-radius:8px}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.ok{background:var(--ok)}.btn.bad{background:var(--bad)}.btn.ai{background:linear-gradient(135deg,var(--pink-d),var(--purple))}
+.err{color:var(--bad);font-size:.85rem;min-height:1em}
+.app{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
+aside{background:#fff;border-right:1px solid var(--line);padding:1.2rem .8rem;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:.15rem;overflow-y:auto}
+aside .brand{display:flex;align-items:center;gap:.6rem;margin-bottom:1rem;padding:0 .5rem}
+aside .brand img{width:40px;height:40px;border-radius:50%}
+aside .brand span{font-family:'Great Vibes';font-size:1.6rem;color:var(--pink-d)}
+.grp{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);padding:.8rem .9rem .3rem}
+.tab{display:flex;align-items:center;justify-content:space-between;background:none;border:0;text-align:left;padding:.55rem .9rem;border-radius:10px;color:var(--muted);font-weight:500}
+.tab:hover{background:var(--blush)}
+.tab.on{background:var(--pink-l);color:var(--pink-d)}
+.badge{background:var(--pink-d);color:#fff;font-size:.7rem;border-radius:999px;padding:.05rem .5rem;min-width:20px;text-align:center}
+.badge:empty{display:none}
+.badge.alert{background:var(--warn)}
+aside .bottom{margin-top:auto;display:flex;flex-direction:column;gap:.5rem;padding-top:1rem}
+aside .bottom a{color:var(--muted);padding:.4rem .9rem;text-decoration:none}
+main{padding:1.8rem 2.2vw;min-width:0}
+h2{font-size:1.35rem;margin-bottom:1.1rem;display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+h2 .right{margin-left:auto;display:flex;gap:.5rem}
+.live-dot{width:10px;height:10px;border-radius:50%;background:#2fbf71;animation:ping 1.6s infinite;display:inline-block}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(47,191,113,.6)}70%{box-shadow:0 0 0 10px rgba(47,191,113,0)}100%{box-shadow:0 0 0 0 rgba(47,191,113,0)}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-bottom:1.3rem}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.kpi small{color:var(--muted);font-size:.76rem}
+.kpi b{display:block;font-size:1.7rem;font-weight:600;line-height:1.3}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;margin-bottom:1.1rem;overflow-x:auto}
+.panel h3{font-size:.95rem;margin-bottom:.9rem;display:flex;align-items:center;gap:.6rem}
+.cols{display:grid;grid-template-columns:2fr 1fr;gap:1.1rem}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:500;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;padding:.5rem;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:.65rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:.12rem .6rem;border-radius:999px;font-size:.74rem;font-weight:500;background:var(--pink-l);color:var(--pink-d);margin:0 3px 3px 0}
+.pill.nou,.pill.în{background:#fff1d6;color:var(--warn)}
+.pill.contactat{background:#e3efff;color:#2e6bc4}
+.pill.finalizat,.pill.aprobat{background:#ddf4e7;color:var(--ok)}
+.pill.respins,.pill.alert{background:#fbe0e4;color:var(--bad)}
+.pill.color{background:#f3eefe;color:var(--purple)}
+.muted{color:var(--muted)}
+.empty{color:var(--muted);text-align:center;padding:2rem}
+.chart{display:flex;align-items:flex-end;gap:6px;height:170px;padding-top:14px}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.bar i{display:block;width:100%;background:linear-gradient(180deg,var(--pink),var(--pink-d));border-radius:6px 6px 2px 2px;min-height:2px;position:relative}
+.bar i::after{content:attr(data-v);position:absolute;top:-17px;left:0;right:0;text-align:center;font-size:.68rem;color:var(--muted);font-style:normal}
+.bar span{font-size:.62rem;color:var(--muted)}
+.hbar{display:flex;align-items:center;gap:.6rem;margin-bottom:.55rem;font-size:.84rem}
+.hbar .l{width:130px;flex-shrink:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar .t{flex:1;height:8px;background:var(--pink-l);border-radius:8px;overflow:hidden}
+.hbar .t i{display:block;height:100%;background:var(--pink-d);border-radius:8px}
+.hbar b{width:44px;text-align:right;font-weight:500}
+.funnel div{display:flex;align-items:center;gap:.8rem;margin-bottom:.5rem}
+.funnel i{display:block;height:30px;background:linear-gradient(90deg,var(--pink),var(--purple));border-radius:8px;min-width:4px}
+.funnel span{font-size:.82rem;white-space:nowrap}
+.ai-box{white-space:pre-wrap;background:linear-gradient(135deg,#fff5f8,#f6f0ff);border:1px solid var(--line);border-radius:12px;padding:1rem;line-height:1.6;font-size:.9rem;margin-top:.8rem}
+.chats{display:grid;grid-template-columns:300px 1fr;gap:1.1rem;height:calc(100vh - 140px)}
+.chat-list{overflow-y:auto;background:#fff;border:1px solid var(--line);border-radius:14px}
+.chat-item{padding:.85rem 1rem;border-bottom:1px solid var(--line);cursor:pointer}
+.chat-item:hover,.chat-item.on{background:var(--blush)}
+.chat-item p{color:var(--muted);font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat-view{background:#fff;border:1px solid var(--line);border-radius:14px;overflow-y:auto;padding:1.2rem;display:flex;flex-direction:column;gap:.6rem}
+.m{max-width:75%;padding:.6rem .9rem;border-radius:14px;white-space:pre-wrap;line-height:1.45}
+.m.user{align-self:flex-end;background:var(--pink);color:#fff}
+.m.assistant{align-self:flex-start;background:var(--blush)}
+.m time{display:block;font-size:.68rem;opacity:.7;margin-top:.2rem}
+.handoff-note{background:#fff1d6;color:#8a5a10;border-radius:10px;padding:.6rem .9rem;font-size:.85rem}
+.card-row{border:1px solid var(--line);border-radius:12px;padding:1rem;margin-bottom:.8rem;display:flex;gap:1rem;justify-content:space-between;align-items:flex-start}
+.card-row .stars{color:#f0a93b}
+.card-row img.ph{width:110px;height:110px;object-fit:cover;border-radius:10px;cursor:zoom-in}
+.actions{display:flex;gap:.4rem;flex-wrap:wrap;align-items:flex-start}
+.filters{display:flex;gap:.4rem;margin-bottom:1rem;flex-wrap:wrap}
+a.tel{color:var(--pink-d);font-weight:600;text-decoration:none}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-grid label{display:flex;flex-direction:column;gap:.3rem;font-size:.8rem;color:var(--muted)}
+.form-grid label.full{grid-column:1/-1}
+.check{display:flex;flex-direction:row!important;align-items:center;gap:.5rem!important;color:var(--ink)!important}
+.prod-img{width:52px;height:64px;object-fit:cover;border-radius:8px}
+.badge-edit{display:flex;flex-wrap:wrap;gap:.3rem}
+.badge-edit button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.15rem .6rem;font-size:.74rem;color:var(--muted)}
+.badge-edit button.on{background:var(--pink-d);border-color:var(--pink-d);color:#fff}
+.heat-wrap{position:relative;border:1px solid var(--line);border-radius:12px;overflow:auto;height:72vh;background:#fff}
+.heat-wrap iframe{width:100%;border:0;display:block;pointer-events:none}
+.heat-wrap canvas{position:absolute;left:0;top:0;pointer-events:none}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.8);display:grid;place-items:center;z-index:9}
+.lb img{max-width:90vw;max-height:90vh;border-radius:10px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap}aside .brand,.grp{display:none}aside .bottom{margin:0;flex-direction:row;padding:0}.cols,.cols3,.cols2,.chats,.form-grid{grid-template-columns:1fr}.chats{height:auto}.chat-list{max-height:300px}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = t => new Date(t).toLocaleString('ro-RO', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+const dur = s => s < 60 ? s + 's' : Math.floor(s / 60) + 'm ' + (s % 60) + 's';
+const BASE = window.ADMIN_BASE ?? '/';
+const SITE_LINK = window.ADMIN_SITE_LINK ?? (p => p === 'acasa' ? '/' : p.startsWith('produs/') ? '/' + p : '/' + p);
+const PAGES = { acasa: 'Acasă', catalog: 'Catalog', produs: 'Pagină produs', culori: 'Culori', cadouri: 'Ghid cadouri', despre: 'Despre', recenzii: 'Recenzii', oferta: 'Cere ofertă', contact: 'Contact', favorite: 'Favorite', '404': 'Pagină inexistentă' };
+const BADGES = ['Bestseller', 'Nou', 'Recomandat', 'Personalizat', 'Cel mai bun raport', 'Ediție limitată'];
+const ls = { get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} }, del: k => { try { localStorage.removeItem(k); } catch {} } };
+let token = ls.get('pv_admin');
+let tab = 'dash', timer = null, chatSel = null, reviewFilter = 'în așteptare', heatPage = 'acasa';
+
+async function api(url, opts = {}) {
+  const r = await fetch(BASE + 'api/admin/' + url, { ...opts, headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token }, body: opts.body ? JSON.stringify(opts.body) : undefined });
+  if (r.status === 401) { logout(); throw new Error('auth'); }
+  return r.json();
+}
+function logout() { ls.del('pv_admin'); token = null; clearInterval(timer); renderLogin(); }
+function renderLogin() {
+  $('#root').innerHTML = `<div class="login"><form id="lf"><img src="${BASE}img/logo.jpg" alt=""><h1 class="script">Panou admin</h1>
+    <input type="password" name="pw" placeholder="Parola" autofocus required><button class="btn">Intră</button>${window.ADMIN_HINT || ''}<p class="err"></p></form></div>`;
+  $('#lf').onsubmit = async e => {
+    e.preventDefault();
+    const r = await fetch(BASE + 'api/admin/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: e.target.pw.value }) });
+    const d = await r.json();
+    if (d.token) { token = d.token; ls.set('pv_admin', token); renderApp(); } else $('.err').textContent = d.error;
+  };
+}
+const TABS = [
+  ['Prezentare', [['dash', '📊 Analytics', 'b-live'], ['live', '🟢 Live acum'], ['products', '🌹 Produse'], ['search', '🔎 Căutări & culori'], ['heat', '🔥 Heatmap']]],
+  ['Clienți', [['offers', '📝 Cereri ofertă', 'b-offers'], ['chats', '💬 Conversații', 'b-handoff'], ['reviews', '⭐ Recenzii', 'b-reviews'], ['questions', '❓ Întrebări produse', 'b-questions'], ['subs', '💌 Abonați']]],
+  ['Site', [['settings', '⚙️ Promoții & setări'], ['system', '🛠️ SEO & erori', 'b-errors']]],
+];
+function renderApp() {
+  $('#root').innerHTML = `<div class="app"><aside>
+    <div class="brand"><img src="${BASE}img/logo.jpg" alt=""><span>Petals.vivi</span></div>
+    ${TABS.map(([g, ts]) => `<div class="grp">${g}</div>` + ts.map(([k, t, b]) => `<button class="tab" data-t="${k}">${t} ${b ? `<span class="badge${b === 'b-handoff' || b === 'b-errors' ? ' alert' : ''}" id="${b}"></span>` : ''}</button>`).join('')).join('')}
+    <div class="bottom"><a href="${SITE_LINK('acasa')}">↗ Vezi site-ul</a><button class="btn ghost sm" id="logout">Ieșire</button></div>
+  </aside><main id="main"></main></div>`;
+  $$('.tab').forEach(b => b.onclick = () => { tab = b.dataset.t; show(); });
+  $('#logout').onclick = logout;
+  show(); clearInterval(timer);
+  timer = setInterval(() => { if (tab === 'live' || tab === 'dash') show(true); else badges(); }, 5000);
+}
+async function badges() {
+  const s = await api('stats');
+  const set = (id, v) => { const el = $('#' + id); if (el) el.textContent = v || ''; };
+  set('b-live', s.live); set('b-offers', s.totals.newOffers); set('b-reviews', s.totals.pendingReviews);
+  set('b-questions', s.totals.pendingQuestions); set('b-handoff', s.totals.handoffs); set('b-errors', s.totals.errors);
+  return s;
+}
+async function show(silent) {
+  $$('.tab').forEach(b => b.classList.toggle('on', b.dataset.t === tab));
+  const m = $('#main');
+  if (!silent) m.innerHTML = '<p class="muted">Se încarcă...</p>';
+  try { await views[tab](m); } catch (e) { if (e.message !== 'auth') { console.error(e); m.innerHTML = '<p class="err">Eroare la încărcare.</p>'; } }
+}
+const hbars = (obj, map = {}, lim = 8) => {
+  const entries = Object.entries(obj || {}).sort((a, b) => b[1] - a[1]).slice(0, lim);
+  const max = Math.max(1, ...entries.map(e => e[1]));
+  return entries.length ? entries.map(([k, v]) => `<div class="hbar"><span class="l" title="${esc(map[k] || k)}">${esc(map[k] || k)}</span><span class="t"><i style="width:${v / max * 100}%"></i></span><b>${v}</b></div>`).join('') : '<p class="muted">Încă nu sunt date.</p>';
+};
+async function aiBtn(btn, path, body, out) {
+  btn.disabled = true; const t = btn.textContent; btn.textContent = '✨ Se generează...';
+  try { const r = await api(path, { method: 'POST', body: body || {} }); out.hidden = false; out.textContent = r.text || r.error || ''; } finally { btn.disabled = false; btn.textContent = t; }
+}
+function lightbox(src) { const d = document.createElement('div'); d.className = 'lb'; d.innerHTML = `<img src="${src}" alt="">`; d.onclick = () => d.remove(); document.body.appendChild(d); }
+
+const views = {
+  async dash(m) {
+    const s = await badges();
+    const max = Math.max(1, ...s.days.map(d => d.visitors));
+    const fmax = Math.max(1, s.funnel[0].n);
+    m.innerHTML = `<h2>Analytics</h2>
+    <div class="kpis">
+      <div class="kpi"><small><span class="live-dot"></span> Acum pe site</small><b>${s.live}</b></div>
+      <div class="kpi"><small>Vizitatori azi</small><b>${s.today.visitors}</b></div>
+      <div class="kpi"><small>Afișări azi</small><b>${s.today.views}</b></div>
+      <div class="kpi"><small>Vizitatori unici (total)</small><b>${s.totals.visitors}</b></div>
+      <div class="kpi"><small>Cereri ofertă</small><b>${s.totals.offers}</b></div>
+      <div class="kpi"><small>Conversie</small><b>${s.totals.visitors ? (s.totals.offers / s.totals.visitors * 100).toFixed(1) : 0}%</b></div>
+    </div>
+    <div class="cols">
+      <div class="panel"><h3>Vizitatori unici – ultimele 14 zile</h3><div class="chart">${s.days.map(d => `<div class="bar"><i data-v="${d.visitors}" style="height:${d.visitors / max * 85}%"></i><span>${d.date.slice(8)}.${d.date.slice(5, 7)}</span></div>`).join('')}</div></div>
+      <div class="panel"><h3>Drumul clientului</h3><div class="funnel">${s.funnel.map(f => `<div><i style="width:${Math.max(2, f.n / fmax * 60)}%"></i><span><b>${f.n}</b> ${esc(f.step)}</span></div>`).join('')}</div></div>
+    </div>
+    <div class="cols3">
+      <div class="panel"><h3>Pagini vizitate</h3>${hbars(s.pages, PAGES)}</div>
+      <div class="panel"><h3>De unde vin</h3>${hbars(s.referrers)}</div>
+      <div class="panel"><h3>Dispozitive</h3>${hbars(s.devices)}</div>
+    </div>
+    <div class="panel"><h3>✨ Sfaturi de vânzare (AI) <button class="btn ai sm" id="aiIns">Analizează</button></h3><div class="ai-box" id="aiOut" hidden></div></div>`;
+    $('#aiIns').onclick = e => aiBtn(e.target, 'ai/insights', {}, $('#aiOut'));
+  },
+
+  async live(m) {
+    const list = await api('live'); badges();
+    m.innerHTML = `<h2><span class="live-dot"></span> Vizitatori live <span class="pill">${list.length}</span></h2>
+    <div class="panel">${list.length ? `<table><tr><th>Vizitator</th><th>Pagina</th><th>Dispozitiv</th><th>Pe site de</th><th>Sursa</th></tr>
+      ${list.sort((a, b) => b.lastSeen - a.lastSeen).map(v => `<tr><td>#${esc(v.vid)}</td><td><span class="pill">${esc(PAGES[v.page] || v.page)}</span>${v.product ? ' ' + esc(v.product) : ''}</td>
+      <td>${esc(v.device)}</td><td>${dur(v.onSiteSec)}</td><td class="muted">${esc(v.ref ? (() => { try { return new URL(v.ref).hostname } catch { return v.ref } })() : 'Direct')}</td></tr>`).join('')}</table>`
+      : '<p class="empty">Nimeni pe site chiar acum. Lista se actualizează la fiecare 5 secunde.</p>'}</div>`;
+  },
+
+  async products(m) {
+    const [s, list] = await Promise.all([api('stats'), api('products')]);
+    const row = id => s.products.find(x => x.id === id) || {};
+    m.innerHTML = `<h2>Produse</h2>
+    <div class="panel"><table><tr><th></th><th>Produs</th><th class="num">Vizualizări</th><th class="num">♥ Favorite</th><th class="num">Cereri</th><th class="num">Notă</th><th>Etichete (badge-uri)</th><th>Opțiuni</th></tr>
+    ${list.map(p => { const r = row(p.id); return `<tr data-id="${p.id}"><td><img class="prod-img" src="${BASE + p.images[0]}" alt=""></td>
+      <td><b>${esc(p.name)}</b><br><a class="muted" href="${SITE_LINK('produs/' + p.id)}" target="_blank">vezi pagina ↗</a></td>
+      <td class="num">${r.views || 0}</td><td class="num">${r.wishlist || 0}</td><td class="num">${r.offers || 0}</td><td class="num">${p.rating ? p.rating + '★' : '—'}</td>
+      <td><div class="badge-edit">${BADGES.map(b => `<button data-b="${b}" class="${p.badges.includes(b) ? 'on' : ''}">${b}</button>`).join('')}</div></td>
+      <td><label class="check"><input type="checkbox" data-k="featured" ${p.featured ? 'checked' : ''}> Recomandat pe Acasă</label><label class="check"><input type="checkbox" data-k="hidden" ${p.hidden ? 'checked' : ''}> Ascuns</label>
+      <input data-k="price" placeholder="Preț (opțional)" value="${esc(p.price || '')}" style="width:130px;margin-top:.3rem"><br><button class="btn ai sm" data-ai="${p.id}" style="margin-top:.4rem">✨ Descriere AI</button></td></tr>
+      <tr class="desc-row" data-for="${p.id}" hidden><td colspan="8"><div class="ai-box"></div><button class="btn sm" data-use="${p.id}">Folosește descrierea</button></td></tr>`; }).join('')}</table>
+    <p class="muted" style="margin-top:.8rem">Etichetele, prețul și opțiunile se salvează automat. Dacă lași prețul gol, pe site apare „Preț la cerere”.</p></div>`;
+    const put = (id, body) => api('products', { method: 'PUT', body: { id, ...body } });
+    $$('tr[data-id]').forEach(tr => {
+      const id = tr.dataset.id;
+      $$('.badge-edit button', tr).forEach(b => b.onclick = async () => { b.classList.toggle('on'); await put(id, { badges: $$('.badge-edit button.on', tr).map(x => x.dataset.b) }); });
+      $$('input[type=checkbox]', tr).forEach(c => c.onchange = () => put(id, { [c.dataset.k]: c.checked }));
+      $('input[data-k=price]', tr).onchange = e => put(id, { price: e.target.value });
+      $('[data-ai]', tr).onclick = async e => { const r = $(`tr[data-for="${id}"]`); r.hidden = false; await aiBtn(e.target, 'ai/description', { id }, $('.ai-box', r)); };
+    });
+    $$('[data-use]').forEach(b => b.onclick = async () => { await put(b.dataset.use, { description: $('.ai-box', b.closest('tr')).textContent }); b.textContent = '✓ Salvat'; });
+  },
+
+  async search(m) {
+    const s = await api('stats');
+    m.innerHTML = `<h2>Căutări & culori</h2><div class="cols3">
+      <div class="panel"><h3>Ce caută oamenii</h3>${hbars(s.searches, {}, 15)}</div>
+      <div class="panel"><h3>Căutări fără rezultat <span class="pill alert">idei de produse noi</span></h3>${hbars(s.zeroSearches, {}, 15)}</div>
+      <div class="panel"><h3>Culori alese din catalog</h3>${hbars(s.colorsPicked, {}, 17)}</div></div>`;
+  },
+
+  async heat(m) {
+    const s = await api('stats');
+    const pages = Object.keys(s.heatmapPages);
+    if (!pages.includes(heatPage)) heatPage = pages[0] || 'acasa';
+    const pts = await api('heatmap?page=' + encodeURIComponent(heatPage));
+    m.innerHTML = `<h2>Heatmap – unde dau click oamenii <select id="hp">${(pages.length ? pages : ['acasa']).map(p => `<option value="${p}" ${p === heatPage ? 'selected' : ''}>${esc(PAGES[p] || p)} (${s.heatmapPages[p] || 0})</option>`).join('')}</select></h2>
+      <div class="heat-wrap" id="hw"><iframe id="hf" src="${SITE_LINK(heatPage === 'produs' ? 'produs/royal-love' : heatPage)}" title="Pagina"></iframe><canvas id="hc"></canvas></div>
+      <p class="muted" style="margin-top:.6rem">${pts.length} click-uri înregistrate. Zonele roșii = cele mai multe click-uri. ${heatPage === 'produs' ? 'Pentru paginile de produs, punctele sunt cumulate pe toate produsele.' : ''}</p>`;
+    $('#hp').onchange = e => { heatPage = e.target.value; show(); };
+    const f = $('#hf'), c = $('#hc');
+    f.onload = () => {
+      let H = 3000; try { H = f.contentDocument.documentElement.scrollHeight; } catch {}
+      f.style.height = H + 'px'; c.width = f.clientWidth; c.height = H;
+      const g = c.getContext('2d');
+      for (const [x, y] of pts) {
+        const px = x / 100 * c.width; const grd = g.createRadialGradient(px, y, 0, px, y, 28);
+        grd.addColorStop(0, 'rgba(255,40,80,.35)'); grd.addColorStop(1, 'rgba(255,40,80,0)'); g.fillStyle = grd; g.fillRect(px - 28, y - 28, 56, 56);
+      }
+    };
+  },
+
+  async offers(m) {
+    const list = await api('offers'); badges();
+    m.innerHTML = `<h2>Cereri ofertă <span class="pill">${list.length}</span></h2><div class="panel">${list.length ? `<table>
+      <tr><th>Data</th><th>Client</th><th>Ce dorește</th><th>Status</th><th></th></tr>
+      ${list.map(o => `<tr><td class="muted">${fmt(o.createdAt)}</td>
+        <td><b>${esc(o.name)}</b><br><a class="tel" href="tel:${esc(o.phone)}">${esc(o.phone)}</a></td>
+        <td>${o.products.map(p => `<span class="pill">${esc(p)}</span>`).join('')}${(o.colors || []).map(p => `<span class="pill color">🎨 ${esc(p)}</span>`).join('')}${(o.extras || []).map(p => `<span class="pill">+ ${esc(p)}</span>`).join('')}
+          ${o.occasion ? `<div><b>Ocazie:</b> ${esc(o.occasion)}</div>` : ''}${o.date ? `<div><b>Pentru data:</b> ${esc(o.date)}</div>` : ''}<div>${esc(o.details)}</div></td>
+        <td><select data-id="${o.id}">${['nou', 'contactat', 'finalizat'].map(s => `<option ${s === o.status ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+        <td><button class="btn bad sm" data-del="${o.id}">Șterge</button></td></tr>`).join('')}</table>` : '<p class="empty">Nicio cerere încă.</p>'}</div>`;
+    $$('select', m).forEach(s => s.onchange = async () => { await api('offers/' + s.dataset.id, { method: 'PATCH', body: { status: s.value } }); badges(); });
+    $$('[data-del]', m).forEach(b => b.onclick = async () => { if (b.dataset.sure) { await api('offers/' + b.dataset.del, { method: 'DELETE' }); show(); } else { b.dataset.sure = 1; b.textContent = 'Sigur?'; } });
+  },
+
+  async chats(m) {
+    const list = await api('chats'); badges();
+    if (!list.length) { m.innerHTML = '<h2>Conversații chat</h2><div class="panel"><p class="empty">Nicio conversație încă.</p></div>'; return; }
+    if (!chatSel || !list.find(c => c.id === chatSel)) chatSel = list[0].id;
+    const c = list.find(c => c.id === chatSel);
+    if (c.handoff && !c.handoffSeen) api('chats/' + c.id, { method: 'PATCH', body: {} }).then(badges);
+    m.innerHTML = `<h2>Conversații chat <span class="pill">${list.length}</span> <span class="muted" style="font-size:.8rem;font-weight:400">🙋 = a cerut să vorbească cu un om</span>
+      <span class="right"><button class="btn ai sm" id="aiFaq">✨ Creează FAQ din conversații</button></span></h2>
+      <div class="ai-box" id="faqOut" hidden></div>
+      <div class="chats"><div class="chat-list">${list.map(x => `<div class="chat-item ${x.id === chatSel ? 'on' : ''}" data-id="${x.id}">
+        <b>${x.handoff ? '🙋 ' : ''}${fmt(x.updatedAt || x.startedAt)}</b> <span class="muted">· ${x.messages.length} mesaje${x.handoff && !x.handoffSeen ? ' · <span class="pill alert">nou</span>' : ''}</span>
+        <p>${esc(x.messages.find(y => y.role === 'user')?.content || '')}</p></div>`).join('')}</div>
+      <div class="chat-view">${c.handoff ? '<div class="handoff-note">🙋 Acest client a cerut să vorbească cu un om și a primit linkurile spre Instagram, TikTok și Facebook. Verifică mesajele private.</div>' : ''}
+        ${c.page ? `<p class="muted">A început chatul pe: ${esc(PAGES[c.page] || c.page)}</p>` : ''}
+        ${c.messages.map(x => `<div class="m ${x.role}">${esc(x.content)}${x.links ? '<br>🔗 ' + x.links.map(l => esc(l.label)).join(', ') : ''}<time>${fmt(x.t)}</time></div>`).join('')}</div></div>`;
+    $$('.chat-item', m).forEach(el => el.onclick = () => { chatSel = el.dataset.id; show(true); });
+    $('#aiFaq').onclick = e => aiBtn(e.target, 'ai/faq', {}, $('#faqOut'));
+  },
+
+  async reviews(m) {
+    const [list, prods] = await Promise.all([api('reviews'), api('products')]); badges();
+    const pn = id => prods.find(p => p.id === id)?.name || '';
+    const shown = list.filter(r => reviewFilter === 'toate' || r.status === reviewFilter);
+    m.innerHTML = `<h2>Recenzii <span class="right"><button class="btn ai sm" id="aiRs">✨ Rezumat AI al recenziilor</button></span></h2><div class="ai-box" id="rsOut" hidden></div>
+      <div class="filters">${['în așteptare', 'aprobat', 'respins', 'toate'].map(f => `<button class="btn sm ${f === reviewFilter ? '' : 'ghost'}" data-f="${f}">${f} (${f === 'toate' ? list.length : list.filter(r => r.status === f).length})</button>`).join('')}</div>
+      <div class="panel">${shown.length ? shown.map(r => `<div class="card-row"><div style="flex:1">
+        <span class="stars">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</span> <b>${esc(r.name)}</b> <span class="muted">· ${fmt(r.createdAt)}${r.product ? ' · ' + esc(pn(r.product)) : ''}</span>
+        <span class="pill ${r.status.split(' ')[0]}">${r.status}</span>${r.verified ? '<span class="pill aprobat">✓ verificat</span>' : ''}
+        <p style="margin-top:.4rem">${esc(r.text)}</p>${r.ratings && Object.keys(r.ratings).length ? `<p class="muted" style="font-size:.8rem">${Object.entries(r.ratings).map(([k, v]) => `${k}: ${v}★`).join(' · ')}</p>` : ''}</div>
+        ${r.photo ? `<img class="ph" src="${r.photo}" alt="">` : ''}
+        <div class="actions">
+          ${r.status !== 'aprobat' ? `<button class="btn ok sm" data-s="aprobat" data-id="${r.id}">Aprobă</button>` : ''}
+          ${r.status !== 'respins' ? `<button class="btn ghost sm" data-s="respins" data-id="${r.id}">${r.status === 'aprobat' ? 'Ascunde' : 'Respinge'}</button>` : ''}
+          <button class="btn ghost sm" data-v="${r.id}" data-on="${r.verified ? 0 : 1}">${r.verified ? 'Scoate „verificat”' : '✓ Client verificat'}</button>
+          <button class="btn bad sm" data-del="${r.id}">Șterge</button></div></div>`).join('') : '<p class="empty">Nicio recenzie aici.</p>'}</div>`;
+    $$('[data-f]', m).forEach(b => b.onclick = () => { reviewFilter = b.dataset.f; show(true); });
+    $$('[data-s]', m).forEach(b => b.onclick = async () => { await api('reviews/' + b.dataset.id, { method: 'PATCH', body: { status: b.dataset.s } }); show(true); });
+    $$('[data-v]', m).forEach(b => b.onclick = async () => { await api('reviews/' + b.dataset.v, { method: 'PATCH', body: { verified: b.dataset.on === '1' } }); show(true); });
+    $$('[data-del]', m).forEach(b => b.onclick = async () => { if (b.dataset.sure) { await api('reviews/' + b.dataset.del, { method: 'DELETE' }); show(true); } else { b.dataset.sure = 1; b.textContent = 'Sigur?'; } });
+    $$('img.ph', m).forEach(i => i.onclick = () => lightbox(i.src));
+    $('#aiRs').onclick = e => aiBtn(e.target, 'ai/review-summary', {}, $('#rsOut'));
+  },
+
+  async questions(m) {
+    const [list, prods] = await Promise.all([api('questions'), api('products')]); badges();
+    const pn = id => prods.find(p => p.id === id)?.name || id;
+    m.innerHTML = `<h2>Întrebări despre produse</h2><div class="panel">${list.length ? list.map(q => `<div class="card-row"><div style="flex:1">
+      <b>${esc(q.name)}</b> <span class="muted">· ${fmt(q.createdAt)} · ${esc(pn(q.product))}</span> ${q.answer ? '<span class="pill aprobat">răspuns publicat</span>' : '<span class="pill nou">fără răspuns</span>'}
+      <p style="margin:.4rem 0">Î: ${esc(q.question)}</p>
+      <textarea rows="2" style="width:100%" placeholder="Scrie răspunsul – apare pe pagina produsului" data-a="${q.id}">${esc(q.answer)}</textarea></div>
+      <div class="actions"><button class="btn ok sm" data-save="${q.id}">Publică răspunsul</button><button class="btn bad sm" data-del="${q.id}">Șterge</button></div></div>`).join('') : '<p class="empty">Nicio întrebare încă.</p>'}</div>`;
+    $$('[data-save]', m).forEach(b => b.onclick = async () => { await api('questions/' + b.dataset.save, { method: 'PATCH', body: { answer: $(`[data-a="${b.dataset.save}"]`).value, status: 'răspuns' } }); show(true); });
+    $$('[data-del]', m).forEach(b => b.onclick = async () => { await api('questions/' + b.dataset.del, { method: 'DELETE' }); show(true); });
+  },
+
+  async subs(m) {
+    const list = await api('subscribers');
+    m.innerHTML = `<h2>Abonați la noutăți <span class="pill">${list.length}</span> <span class="right"><button class="btn ghost sm" id="copyAll">Copiază lista</button></span></h2>
+      <div class="panel">${list.length ? `<table><tr><th>Data</th><th>Contact</th><th>Sursa</th><th></th></tr>${list.map(s => `<tr><td class="muted">${fmt(s.createdAt)}</td><td>${esc(s.contact)}</td><td>${esc(s.source)}</td><td><button class="btn bad sm" data-del="${s.id}">Șterge</button></td></tr>`).join('')}</table>` : '<p class="empty">Niciun abonat încă. Popup-ul de pe site îi colectează.</p>'}</div>`;
+    $$('[data-del]', m).forEach(b => b.onclick = async () => { await api('subscribers/' + b.dataset.del, { method: 'DELETE' }); show(true); });
+    $('#copyAll').onclick = async e => { try { await navigator.clipboard.writeText(list.map(s => s.contact).join('\n')); e.target.textContent = '✓ Copiat'; } catch { e.target.textContent = 'Nu s-a putut copia'; } };
+  },
+
+  async settings(m) {
+    const s = await api('settings');
+    m.innerHTML = `<h2>Promoții & setări</h2><form class="panel" id="sf"><div class="form-grid">
+      <label class="full">Bară de promoție (sus pe toate paginile) – lasă gol ca să nu apară<input name="promoText" value="${esc(s.promoText)}" placeholder="ex: 🎄 Comenzi de Crăciun – ultimele zile!"></label>
+      <label>Promoția se termină la (opțional – apare numărătoare inversă)<input type="datetime-local" name="promoEnd" value="${esc(s.promoEnd)}"></label><div></div>
+      <label class="check"><input type="checkbox" name="popupEnabled" ${s.popupEnabled ? 'checked' : ''}> Popup de abonare activ</label>
+      <label class="check"><input type="checkbox" name="exitIntent" ${s.exitIntent ? 'checked' : ''}> Arată popup-ul când clientul vrea să plece (desktop)</label>
+      <label>Titlu popup<input name="popupTitle" value="${esc(s.popupTitle)}"></label>
+      <label>Text popup<input name="popupText" value="${esc(s.popupText)}"></label>
+      <label>Telefon (afișează buton de apel) – opțional<input name="phone" value="${esc(s.phone)}" placeholder="07xx xxx xxx"></label>
+      <label>WhatsApp (număr, afișează buton WhatsApp) – opțional<input name="whatsapp" value="${esc(s.whatsapp)}" placeholder="407xxxxxxxx"></label>
+    </div><button class="btn" style="margin-top:1rem">Salvează</button> <span class="muted" id="saved"></span></form>`;
+    $('#sf').onsubmit = async e => {
+      e.preventDefault(); const f = e.target; const body = {};
+      for (const el of f.elements) if (el.name) body[el.name] = el.type === 'checkbox' ? el.checked : el.value;
+      await api('settings', { method: 'PUT', body }); $('#saved').textContent = '✓ Salvat – modificările apar imediat pe site';
+    };
+  },
+
+  async system(m) {
+    const errs = await api('errors'); badges();
+    m.innerHTML = `<h2>SEO & erori</h2><div class="cols2">
+      <div class="panel"><h3>Audit SEO automat <button class="btn sm" id="audit">Rulează auditul</button></h3><div id="auditOut" class="muted">Verifică titlurile, descrierile, H1, imaginile lipsă și alt-urile pe toate paginile.</div>
+        <p class="muted" style="margin-top:1rem;font-size:.8rem">Sitemap: <a href="${BASE}sitemap.xml" target="_blank">sitemap.xml</a> · robots.txt · date structurate Product, FAQ, Breadcrumb, Store – incluse automat.</p></div>
+      <div class="panel"><h3>Erori pe site (din browserele clienților) ${errs.length ? '<button class="btn ghost sm" id="clr">Golește</button>' : ''}</h3>
+        ${errs.length ? `<table><tr><th>Când</th><th>Pagina</th><th>Eroare</th></tr>${errs.slice(0, 50).map(e => `<tr><td class="muted">${fmt(e.t)}</td><td>${esc(e.page)}</td><td>${esc(e.msg)}<br><small class="muted">${esc(e.src)}:${esc(e.line)}</small></td></tr>`).join('')}</table>` : '<p class="empty">✓ Nicio eroare raportată.</p>'}</div></div>`;
+    if ($('#clr')) $('#clr').onclick = async () => { await api('errors', { method: 'DELETE' }); show(true); };
+    $('#audit').onclick = async () => {
+      const o = $('#auditOut'); o.textContent = 'Se verifică...';
+      try {
+        const r = await fetch(BASE + 'api/admin/seo-audit', { headers: { Authorization: 'Bearer ' + token } }).then(r => r.json());
+        if (r.error) throw new Error(r.error);
+        o.innerHTML = `<p><b>${r.checked}</b> pagini verificate · <b>${r.issues.length}</b> probleme</p>` + (r.issues.length ? '<ul style="margin:.6rem 0 0 1.2rem">' + r.issues.map(i => `<li>${esc(i)}</li>`).join('') + '</ul>' : '<p style="color:var(--ok)">✓ Totul e în regulă.</p>');
+      } catch (e) { o.textContent = 'Auditul rulează doar pe serverul real (nu în previzualizare).'; }
+    };
+  },
+};
+token ? renderApp() : renderLogin();
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "rosu",
+  "name": "Roșu bordo",
+  "hex": "#8e1a1f",
+  "image": "img/culori/rosu.jpg"
+ },
+ {
+  "id": "fucsia",
+  "name": "Fucsia",
+  "hex": "#e0257a",
+  "image": "img/culori/fucsia.jpg"
+ },
+ {
+  "id": "roz",
+  "name": "Roz",
+  "hex": "#ef8bb3",
+  "image": "img/culori/roz.jpg"
+ },
+ {
+  "id": "roz-pudra",
+  "name": "Roz pudră",
+  "hex": "#f4b8bd",
+  "image": "img/culori/roz-pudra.jpg"
+ },
+ {
+  "id": "roz-prafuit",
+  "name": "Roz prăfuit",
+  "hex": "#cf8ea6",
+  "image": "img/culori/roz-prafuit.jpg"
+ },
+ {
+  "id": "piersica",
+  "name": "Piersică",
+  "hex": "#f7b27a",
+  "image": "img/culori/piersica.jpg"
+ },
+ {
+  "id": "galben-pal",
+  "name": "Galben pal",
+  "hex": "#f5f08a",
+  "image": "img/culori/galben-pal.jpg"
+ },
+ {
+  "id": "verde-crud",
+  "name": "Verde crud",
+  "hex": "#9bdd52",
+  "image": "img/culori/verde-crud.jpg"
+ },
+ {
+  "id": "tiffany",
+  "name": "Tiffany",
+  "hex": "#a5e3e6",
+  "image": "img/culori/tiffany.jpg"
+ },
+ {
+  "id": "bleu-pal",
+  "name": "Bleu pal",
+  "hex": "#c3cde9",
+  "image": "img/culori/bleu-pal.jpg"
+ },
+ {
+  "id": "albastru-lavanda",
+  "name": "Albastru lavandă",
+  "hex": "#8ea6ef",
+  "image": "img/culori/albastru-lavanda.jpg"
+ },
+ {
+  "id": "albastru",
+  "name": "Albastru",
+  "hex": "#2f6fe4",
+  "image": "img/culori/albastru.jpg"
+ },
+ {
+  "id": "albastru-regal",
+  "name": "Albastru regal",
+  "hex": "#1631c9",
+  "image": "img/culori/albastru-regal.jpg"
+ },
+ {
+  "id": "lila",
+  "name": "Lila",
+  "hex": "#c9a8ec",
+  "image": "img/culori/lila.jpg"
+ },
+ {
+  "id": "lavanda",
+  "name": "Lavandă",
+  "hex": "#9a6ae8",
+  "image": "img/culori/lavanda.jpg"
+ },
+ {
+  "id": "violet",
+  "name": "Violet",
+  "hex": "#5a20c9",
+  "image": "img/culori/violet.jpg"
+ },
+ {
+  "id": "alb",
+  "name": "Alb",
+  "hex": "#f4f2ee",
+  "image": "img/culori/alb.jpg"
+ }
+]
