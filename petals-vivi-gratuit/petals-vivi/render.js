@@ -40,7 +40,7 @@ module.exports = function makeRenderer({ config, colors, mode = 'server', previe
 <meta property="og:type" content="${product ? 'product' : 'website'}">
 <meta property="og:title" content="${esc(full)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${esc(config.url + '/' + (ogImage || 'img/royal-love-1.jpg'))}">
+<meta property="og:image" content="${esc(config.url + '/' + (ogImage || 'img/b/royal-love.jpg'))}">
 <meta property="og:locale" content="ro_RO">
 <meta name="theme-color" content="#0a070a">
 <link rel="icon" href="${img('img/favicon.png')}">
@@ -157,7 +157,7 @@ ${preview ? `<script src="api-core.js"></script><script src="js/mock-api.js"></s
     <ul class="hero-points"><li>🌹 Nu se ofilesc</li><li>🎀 Personalizabile</li><li>📍 ${esc(config.delivery[0])}</li></ul>
   </div>
   <div class="hero-slider" id="heroSlider">
-    ${['royal-love-1', 'mesaj-2', 'teddy-love', 'red-passion-2', 'pink-dream'].map((s, i) => `<img src="${img('img/' + s + '.jpg')}" alt="Buchet de trandafiri de săpun Petals.vivi" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} class="${i ? '' : 'active'}">`).join('')}
+    ${['royal-love', 'curcubeu', 'teddy-love', 'la-multi-ani-mami', 'tiffany', 'duo-plusuri-mov'].map((s, i) => `<img src="${img('img/b/' + s + '.jpg')}" alt="Buchet de trandafiri de săpun Petals.vivi" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} class="${i ? '' : 'active'}">`).join('')}
     <div class="dots"></div>
   </div>
 </section>
@@ -322,7 +322,7 @@ ${preview ? `<script src="api-core.js"></script><script src="js/mock-api.js"></s
       jsonld: [crumbLd([['Acasă', L('acasa')], ['Despre', L('despre')]])],
       body: `
 <section class="section about">
-  <div class="about-img"><img src="${img('img/royal-love-3.jpg')}" alt="Buchet Petalchemy" loading="lazy"><img src="${img('img/buchete-con.jpg')}" alt="Buchete ambalate" class="small" loading="lazy"></div>
+  <div class="about-img"><img src="${img('img/b/roz-prafuit.jpg')}" alt="Buchet Petalchemy" loading="lazy"><img src="${img('img/b/curcubeu-lila.jpg')}" alt="Buchet Curcubeu Lila" class="small" loading="lazy"></div>
   <div class="about-text">
     ${crumbs([['Acasă', L('acasa')], ['Despre', '']])}
     <h1 class="h-title">Despre noi – Petalchemy 🌹</h1>

@@ -1,5 +1,5 @@
 # Petals.vivi – site v2 (multi-pagină)
-site publicat
+
 ## Pornire
 ```bash
 npm install
