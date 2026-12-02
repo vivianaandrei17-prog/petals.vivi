@@ -14,7 +14,7 @@ const colors = read('colors.json'), products = read('products.json');
 const pv = products.map(p => ({ ...p, rating: null, reviewCount: 0, views: 0 }));
 const DATA = `<script>window.SITE_DATA=${JSON.stringify({ config, colors, products, supabaseUrl, supabaseKey }).replace(/</g, '\\u003c')};</script>`;
 const LIBS = `${DATA}<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script><script src="api-core.js"></script><script src="js/supa-api.js"></script>`;
-const R = require('./render')({ config, colors, mode: 'static', scripts: LIBS });
+const R = require('./render')({ config, colors, celofan: JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'celofan.json'), 'utf8')), mode: 'static', scripts: LIBS });
 
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
 for (const d of ['img', 'css', 'js']) fs.cpSync(path.join(__dirname, 'public', d), path.join(out, d), { recursive: true });

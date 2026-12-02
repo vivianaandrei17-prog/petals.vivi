@@ -1,7 +1,7 @@
 /* Randează paginile site-ului. mode 'server' → linkuri /catalog ; mode 'static' → catalog.html (previzualizare) */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-module.exports = function makeRenderer({ config, colors, mode = 'server', preview = false, scripts = '' }) {
+module.exports = function makeRenderer({ config, colors, celofan = [], mode = 'server', preview = false, scripts = '' }) {
   const B = mode === 'server' ? '/' : '';
   const L = (page, id) => {
     if (mode === 'server') return page === 'acasa' ? '/' : page === 'produs' ? `/produs/${id}` : `/${page}`;
@@ -168,8 +168,8 @@ ${preview ? `<script src="api-core.js"></script><script src="js/mock-api.js"></s
   <div class="center"><a href="${L('catalog')}" class="btn btn-ghost">Toate buchetele →</a></div>
 </section>
 <section class="section split">
-  <div class="split-img"><img src="${img('img/culori/fucsia.jpg')}" alt="Trandafiri de săpun fucsia" loading="lazy"><img src="${img('img/culori/tiffany.jpg')}" alt="Trandafiri de săpun tiffany" loading="lazy"><img src="${img('img/culori/violet.jpg')}" alt="Trandafiri de săpun violet" loading="lazy"><img src="${img('img/culori/piersica.jpg')}" alt="Trandafiri de săpun piersică" loading="lazy"></div>
-  <div><p class="eyebrow">${colors.length}+ nuanțe</p><h2>Alege-ți culorile</h2><p class="sub left">De la roșu bordo la tiffany și violet – combină culorile preferate și noi creăm buchetul.</p><a href="${L('culori')}" class="btn">Vezi catalogul de culori</a></div>
+  <div class="split-img"><img src="${img('img/culori/r09.jpg')}" alt="Trandafiri de săpun roz" loading="lazy"><img src="${img('img/culori/r08.jpg')}" alt="Trandafiri de săpun turcoaz" loading="lazy"><img src="${img('img/culori/r16.jpg')}" alt="Trandafiri de săpun mov" loading="lazy"><img src="${img('img/culori/r06.jpg')}" alt="Trandafiri de săpun portocalii" loading="lazy"></div>
+  <div><p class="eyebrow">${colors.length}+ nuanțe</p><h2>Alege-ți culorile</h2><p class="sub left">Peste 90 de nuanțe de trandafiri, inclusiv bicolori, plus zeci de modele de celofan – combină-le cum îți place.</p><a href="${L('culori')}" class="btn">Vezi catalogul de culori</a></div>
 </section>
 <section class="section quiz-teaser">
   <div class="card center-card"><p class="eyebrow">Nu știi ce să alegi?</p><h2>Ghidul de cadouri</h2><p class="sub">Răspunde la 4 întrebări rapide și îți recomandăm buchetul potrivit pentru persoana și ocazia ta.</p><a href="${L('cadouri')}" class="btn">Începe quiz-ul 🎁</a></div>
@@ -189,6 +189,10 @@ ${preview ? `<script src="api-core.js"></script><script src="js/mock-api.js"></s
 <section class="section">
   ${crumbs([['Acasă', L('acasa')], ['Catalog', '']])}
   ${head('Lucrări realizate', 'Catalog', 'Acestea sunt exemple din buchetele făcute până acum. Fiecare buchet este unic și se realizează pe comandă – alegi culorile, mărimea, ambalajul și detaliile, iar noi îl creăm special pentru tine.', 'h1')}
+  <div class="pal-links">
+    <a class="pal-link card" href="${L('culori')}"><span>🌹</span><b>Paleta de culori trandafiri</b><small>${colors.length} culori, inclusiv bicolori</small></a>
+    <a class="pal-link card" href="${L('culori')}#celofan"><span>🎀</span><b>Paleta de culori celofan</b><small>${celofan.length} modele de ambalaj</small></a>
+  </div>
   <div class="grid" id="catalogGrid">${SKEL(6)}</div>
   <div class="card center-card catalog-cta"><h2 class="h2-sm">Vrei ceva doar al tău?</h2><p class="sub">Inspiră-te din modelele de mai sus și din <a href="${L('culori')}">catalogul de culori</a>, apoi spune-ne cum îți imaginezi buchetul.</p><a class="btn" href="${L('oferta')}">Cere un buchet personalizat</a></div>
 </section>
@@ -273,22 +277,46 @@ ${preview ? `<script src="api-core.js"></script><script src="js/mock-api.js"></s
       });
     },
 
-    culori: () => layout('culori', {
-      title: 'Catalog de culori – trandafiri din săpun', description: `Catalog de culori pentru trandafirii din săpun: ${colors.slice(0, 6).map(c => c.name.toLowerCase()).join(', ')} și multe altele.`,
+    culori: () => {
+      const simple = colors.filter(c => c.type !== 'bicolor'), bi = colors.filter(c => c.type === 'bicolor');
+      const card = (c, k, grid) => `
+      <div class="color-card" data-name="${esc(c.name)}" data-family="${esc(c.family || '')}">
+        <div class="c-img" data-k="${k}"><img src="${img(c.image)}" alt="Trandafiri de săpun ${esc(c.name)}" loading="lazy"></div>
+        <div class="c-body"><span class="c-dot" style="background:${esc(c.hex)}"></span><b>${esc(c.name)}</b><button class="c-add" type="button" aria-label="Alege ${esc(c.name)}">+</button></div>
+      </div>`;
+      return layout('culori', {
+      title: 'Paleta de culori – trandafiri și celofan', description: `${simple.length} culori de trandafiri din săpun, ${bi.length} trandafiri bicolori și ${celofan.length} modele de celofan pentru buchetul tău.`,
       jsonld: [crumbLd([['Acasă', L('acasa')], ['Culori', L('culori')]])],
       body: `
 <section class="section">
   ${crumbs([['Acasă', L('acasa')], ['Culori', '']])}
-  ${head('Trandafiri din săpun', 'Catalog de Culori', 'Acestea sunt doar o parte dintre culorile disponibile. Dacă îți dorești o altă nuanță, o combinație specială sau un buchet personalizat, scrie-mi în privat. Îl voi realiza cu drag, în funcție de preferințele tale și de disponibilitatea florilor.', 'h1')}
-  <div class="color-filter chips" id="colorFamily"></div>
-  <div class="color-grid" id="colorGrid">${colors.map((c, k) => `
-    <div class="color-card" data-name="${esc(c.name)}">
-      <div class="c-img" data-k="${k}"><img src="${img(c.image)}" alt="Trandafiri de săpun ${esc(c.name)}" loading="lazy"></div>
-      <div class="c-body"><span class="c-dot" style="background:${esc(c.hex)}"></span><b>${esc(c.name)}</b><button class="c-add" type="button" aria-label="Alege culoarea ${esc(c.name)}">+</button></div>
-    </div>`).join('')}</div>
-  <div class="color-bar" id="colorBar" hidden><span>Ai ales: <b id="colorChosen"></b></span><a class="btn btn-sm" href="${L('oferta')}">Cere ofertă cu aceste culori</a></div>
+  ${head('Alege-ți combinația', 'Paleta de culori', 'Alege culoarea trandafirilor și modelul de celofan, iar noi creăm buchetul exact cum ți-l dorești.', 'h1')}
+  <div class="pal-tabs" role="tablist">
+    <button class="pal-tab on" role="tab" data-tab="trandafiri" aria-selected="true">🌹 Trandafiri</button>
+    <button class="pal-tab" role="tab" data-tab="bicolori" aria-selected="false">🌷 Trandafiri bicolori</button>
+    <button class="pal-tab" role="tab" data-tab="celofan" aria-selected="false">🎀 Celofan</button>
+  </div>
+  <div class="pal-panel" data-panel="trandafiri">
+    <p class="sub pal-note">Acestea sunt doar o parte dintre culorile disponibile. Dacă îți dorești o altă nuanță, o combinație specială sau un buchet personalizat, scrie-mi în privat. Îl voi realiza cu drag, în funcție de preferințele tale și de disponibilitatea florilor.</p>
+    <div class="color-filter chips" id="colorFamily"></div>
+    <div class="color-grid" id="colorGrid">${simple.map((c, k) => card(c, k)).join('')}</div>
+  </div>
+  <div class="pal-panel" data-panel="bicolori" hidden>
+    <p class="sub pal-note">Trandafiri în două nuanțe, pentru un buchet și mai deosebit. Apasă pe + ca să-i adaugi la cererea ta de ofertă.</p>
+    <div class="color-grid" id="biGrid">${bi.map((c, k) => card(c, k)).join('')}</div>
+  </div>
+  <div class="pal-panel" data-panel="celofan" hidden>
+    <p class="sub pal-note">Alege modelul de celofan (ambalaj) preferat – apasă pe + și îl adăugăm automat în cererea ta de ofertă.</p>
+    <div class="color-grid cel-grid" id="celGrid">${celofan.map((c, k) => `
+      <div class="color-card cel-card" data-name="${esc(c.name)}">
+        <div class="c-img" data-k="${k}"><img src="${img(c.image)}" alt="${esc(c.name)} – ambalaj buchet" loading="lazy"></div>
+        <div class="c-body"><span class="cel-nr">${c.id}</span><b>${esc(c.name)}</b><button class="c-add" type="button" aria-label="Alege ${esc(c.name)}">+</button></div>
+      </div>`).join('')}</div>
+  </div>
+  <div class="color-bar" id="colorBar" hidden><span>Ai ales: <b id="colorChosen"></b></span><a class="btn btn-sm" href="${L('oferta')}">Cere ofertă</a></div>
 </section>`,
-    }),
+      });
+    },
 
     cadouri: () => layout('cadouri', {
       title: 'Ghid de cadouri – quiz', description: 'Răspunde la 4 întrebări și află ce buchet din trandafiri de săpun se potrivește persoanei și ocaziei tale.',
@@ -382,7 +410,8 @@ ${preview ? `<script src="api-core.js"></script><script src="js/mock-api.js"></s
     <div class="row"><label>Nume<input name="name" required maxlength="80" placeholder="Numele tău" autocomplete="name"></label>
     <label>Telefon<input name="phone" type="tel" required placeholder="07xx xxx xxx" autocomplete="tel"></label></div>
     <div class="field"><span class="lbl">Ce buchet îți place?</span><div class="chips" id="productChips">${[...products.map(p => p.name), 'Buchet personalizat (altceva)'].map(n => `<button type="button" class="chip" data-n="${esc(n)}">${esc(n)}</button>`).join('')}</div></div>
-    <div class="field"><span class="lbl">Culori dorite <a href="${L('culori')}">(vezi catalogul)</a></span><div class="chips" id="colorChips">${colors.map(c => `<button type="button" class="chip chip-color" data-n="${esc(c.name)}"><i style="background:${esc(c.hex)}"></i>${esc(c.name)}</button>`).join('')}</div></div>
+    <div class="field"><span class="lbl">Culori trandafiri alese <a href="${L('culori')}">(vezi paleta)</a></span><div class="chips" id="colorChips"><span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">Nicio culoare aleasă încă – le poți alege din paleta de culori.</span></div></div>
+    <div class="field"><span class="lbl">Celofan ales <a href="${L('culori')}#celofan">(vezi paleta)</a></span><div class="chips" id="celChips"><span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">Niciun model ales încă – îl poți alege din paleta de celofan.</span></div></div>
     <div class="field"><span class="lbl">Extra</span><div class="chips" id="extraChips">${['Ursuleț croșetat', 'Panglică cu mesaj', 'Fluturi aurii', 'Strasuri', 'Mai mulți trandafiri'].map(n => `<button type="button" class="chip" data-n="${n}">${n}</button>`).join('')}</div></div>
     <div class="row"><label>Ocazia<input name="occasion" maxlength="60" placeholder="ex: zi de naștere"></label><label>Când îți trebuie?<input name="date" type="date"></label></div>
     <label>Detalii<textarea name="details" rows="4" maxlength="1500" placeholder="Mesajul de pe panglică, număr de trandafiri, alte idei..."></textarea></label>

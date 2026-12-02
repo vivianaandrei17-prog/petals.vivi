@@ -50,7 +50,7 @@ async function ai(system, messages, max_tokens = 400) {
 }
 
 const core = require('./api-core').create({ products, colors, config, load: () => db, save, ai: ANTHROPIC_API_KEY ? ai : null });
-const R = require('./render')({ config, colors, mode: 'server' });
+const R = require('./render')({ config, colors, celofan: JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'celofan.json'), 'utf8')), mode: 'server' });
 
 // ---------- anti-spam ----------
 const hits = new Map();

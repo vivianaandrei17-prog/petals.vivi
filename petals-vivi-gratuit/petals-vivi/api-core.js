@@ -97,7 +97,7 @@ Răspunzi mereu în limba română, cald, politicos și scurt (2-4 propoziții),
 Livrare: ${config.delivery.join('; ')}.
 Personalizare: culori, număr de trandafiri, ambalaj, fluturi, ursuleț croșetat, panglică cu mesaj, strasuri.
 Modele: ${ps.map(p => `${p.name} – ${p.short} (mărime ${p.size}; ocazii: ${p.occasions.join(', ')})`).join(' | ')}.
-Culori de trandafiri de săpun (pagina „Culori”): ${colors.map(c => c.name).join(', ')}; alte nuanțe la cerere, în funcție de disponibilitate.
+Pagina „Culori” are o paletă cu ${colors.filter(c => c.type !== 'bicolor').length} culori de trandafiri de săpun (familii: ${[...new Set(colors.filter(c => c.type !== 'bicolor').map(c => c.family))].join(', ')}), ${colors.filter(c => c.type === 'bicolor').length} trandafiri bicolori (în două nuanțe) și o paletă de modele de celofan (ambalaj). Clientul alege cu + și ele intră automat în cererea de ofertă. Alte nuanțe la cerere, în funcție de disponibilitate.
 ${cur ? `Clientul se uită acum la produsul „${cur.name}”: ${cur.description} Pentru cine e: ${cur.forWho.join(', ')}.` : ''}
 Paginile site-ului: Catalog, Culori, Ghid cadouri (quiz), Recenzii, Cere ofertă, Contact.
 Prețul depinde de mărime și personalizare. NU inventa prețuri, termene sau reduceri. Pentru preț exact, clientul completează „Cere ofertă” (nume, telefon, ce dorește) și e sunat.
@@ -110,7 +110,7 @@ Nu discuta subiecte fără legătură cu magazinul. Dacă nu știi ceva, spune s
       m = norm(m);
       if (/pret|cost|cat e|lei|bani/.test(m)) return 'Prețul depinde de mărimea buchetului și de personalizare 🌸 Completează „Cere ofertă” cu numărul tău de telefon și te sunăm cu o ofertă exactă.';
       if (/livr|curier|trimite|ploiesti/.test(m)) return `${config.delivery.join('. ')}. Pentru detalii, lasă-ne o cerere de ofertă cu numărul de telefon.`;
-      if (/culo|nuant/.test(m)) return `Avem trandafiri de săpun în multe culori: ${colors.slice(0, 10).map(c => c.name.toLowerCase()).join(', ')} și altele 🌸 Le vezi pe toate pe pagina „Culori”.`;
+      if (/culo|nuant/.test(m)) return `Avem peste ${colors.length} nuanțe de trandafiri de săpun – roșu, roz, mov, albastru, verde, galben, alb și chiar bicolori – plus zeci de modele de celofan 🌸 Le vezi pe toate pe pagina „Culori” și le poți adăuga direct la cererea de ofertă.`;
       if (/sapun|satin|material|ofil|facut|tine|rezist/.test(m)) return 'Trandafirii sunt din săpun și satin, lucrați manual. Nu se ofilesc, deci buchetul păstrează emoția mult timp 🌹 Păstrează-l ferit de umezeală și soare direct.';
       if (/cadou|recomand|ce sa|idee|potriv/.test(m)) return 'Te ajut cu drag! Încearcă „Ghidul de cadouri” – răspunzi la 4 întrebări și îți recomandăm buchetul potrivit 🎁 Sau spune-mi pentru cine e cadoul și cu ce ocazie.';
       if (/personaliz|mesaj|nume|urs|fluture/.test(m)) return 'Da, personalizăm! Alegi culorile, numărul de trandafiri, ambalajul, un fluture sau un ursuleț și chiar o panglică cu mesajul tău. Scrie-ne ideea în „Cere ofertă”.';

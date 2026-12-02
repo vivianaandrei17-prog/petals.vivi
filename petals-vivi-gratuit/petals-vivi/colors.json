@@ -1,104 +1,754 @@
 [
  {
-  "id": "rosu",
-  "name": "Roșu bordo",
-  "hex": "#8e1a1f",
-  "image": "img/culori/rosu.jpg"
+  "id": "R1",
+  "name": "Nr. 1",
+  "type": "simplu",
+  "hex": "#83cce0",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r01.jpg"
  },
  {
-  "id": "fucsia",
-  "name": "Fucsia",
-  "hex": "#e0257a",
-  "image": "img/culori/fucsia.jpg"
+  "id": "R2",
+  "name": "Nr. 2",
+  "type": "simplu",
+  "hex": "#b0567c",
+  "family": "Roz",
+  "image": "img/culori/r02.jpg"
  },
  {
-  "id": "roz",
-  "name": "Roz",
-  "hex": "#ef8bb3",
-  "image": "img/culori/roz.jpg"
+  "id": "R3",
+  "name": "Nr. 3",
+  "type": "simplu",
+  "hex": "#f3658d",
+  "family": "Roz",
+  "image": "img/culori/r03.jpg"
  },
  {
-  "id": "roz-pudra",
-  "name": "Roz pudră",
-  "hex": "#f4b8bd",
-  "image": "img/culori/roz-pudra.jpg"
+  "id": "R4",
+  "name": "Nr. 4",
+  "type": "simplu",
+  "hex": "#b3050a",
+  "family": "Roșu",
+  "image": "img/culori/r04.jpg"
  },
  {
-  "id": "roz-prafuit",
-  "name": "Roz prăfuit",
-  "hex": "#cf8ea6",
-  "image": "img/culori/roz-prafuit.jpg"
+  "id": "R5",
+  "name": "Nr. 5",
+  "type": "simplu",
+  "hex": "#54114e",
+  "family": "Mov",
+  "image": "img/culori/r05.jpg"
  },
  {
-  "id": "piersica",
-  "name": "Piersică",
-  "hex": "#f7b27a",
-  "image": "img/culori/piersica.jpg"
+  "id": "R6",
+  "name": "Nr. 6",
+  "type": "simplu",
+  "hex": "#fa8f2c",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r06.jpg"
  },
  {
-  "id": "galben-pal",
-  "name": "Galben pal",
-  "hex": "#f5f08a",
-  "image": "img/culori/galben-pal.jpg"
+  "id": "R7",
+  "name": "Nr. 7",
+  "type": "simplu",
+  "hex": "#ef326e",
+  "family": "Roz",
+  "image": "img/culori/r07.jpg"
  },
  {
-  "id": "verde-crud",
-  "name": "Verde crud",
-  "hex": "#9bdd52",
-  "image": "img/culori/verde-crud.jpg"
+  "id": "R8",
+  "name": "Nr. 8",
+  "type": "simplu",
+  "hex": "#1fc6bb",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r08.jpg"
  },
  {
-  "id": "tiffany",
-  "name": "Tiffany",
-  "hex": "#a5e3e6",
-  "image": "img/culori/tiffany.jpg"
+  "id": "R9",
+  "name": "Nr. 9",
+  "type": "simplu",
+  "hex": "#f23c7d",
+  "family": "Roz",
+  "image": "img/culori/r09.jpg"
  },
  {
-  "id": "bleu-pal",
-  "name": "Bleu pal",
-  "hex": "#c3cde9",
-  "image": "img/culori/bleu-pal.jpg"
+  "id": "R10",
+  "name": "Nr. 10",
+  "type": "simplu",
+  "hex": "#f9892c",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r10.jpg"
  },
  {
-  "id": "albastru-lavanda",
-  "name": "Albastru lavandă",
-  "hex": "#8ea6ef",
-  "image": "img/culori/albastru-lavanda.jpg"
+  "id": "R11",
+  "name": "Nr. 11",
+  "type": "simplu",
+  "hex": "#f9a3ac",
+  "family": "Roz",
+  "image": "img/culori/r11.jpg"
  },
  {
-  "id": "albastru",
-  "name": "Albastru",
-  "hex": "#2f6fe4",
-  "image": "img/culori/albastru.jpg"
+  "id": "R12",
+  "name": "Nr. 12",
+  "type": "simplu",
+  "hex": "#a06998",
+  "family": "Mov",
+  "image": "img/culori/r12.jpg"
  },
  {
-  "id": "albastru-regal",
-  "name": "Albastru regal",
-  "hex": "#1631c9",
-  "image": "img/culori/albastru-regal.jpg"
+  "id": "R13",
+  "name": "Nr. 13",
+  "type": "simplu",
+  "hex": "#d9acc5",
+  "family": "Mov",
+  "image": "img/culori/r13.jpg"
  },
  {
-  "id": "lila",
-  "name": "Lila",
-  "hex": "#c9a8ec",
-  "image": "img/culori/lila.jpg"
+  "id": "R14",
+  "name": "Nr. 14",
+  "type": "simplu",
+  "hex": "#f8b6bc",
+  "family": "Roz",
+  "image": "img/culori/r14.jpg"
  },
  {
-  "id": "lavanda",
-  "name": "Lavandă",
-  "hex": "#9a6ae8",
-  "image": "img/culori/lavanda.jpg"
+  "id": "R15",
+  "name": "Nr. 15",
+  "type": "simplu",
+  "hex": "#430b3e",
+  "family": "Mov",
+  "image": "img/culori/r15.jpg"
  },
  {
-  "id": "violet",
-  "name": "Violet",
-  "hex": "#5a20c9",
-  "image": "img/culori/violet.jpg"
+  "id": "R16",
+  "name": "Nr. 16",
+  "type": "simplu",
+  "hex": "#794dc1",
+  "family": "Mov",
+  "image": "img/culori/r16.jpg"
  },
  {
-  "id": "alb",
-  "name": "Alb",
-  "hex": "#f4f2ee",
-  "image": "img/culori/alb.jpg"
+  "id": "R17",
+  "name": "Nr. 17",
+  "type": "simplu",
+  "hex": "#eb3b05",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r17.jpg"
+ },
+ {
+  "id": "R18",
+  "name": "Nr. 18",
+  "type": "simplu",
+  "hex": "#f8ea64",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r18.jpg"
+ },
+ {
+  "id": "R19",
+  "name": "Nr. 19",
+  "type": "simplu",
+  "hex": "#cb050a",
+  "family": "Roșu",
+  "image": "img/culori/r19.jpg"
+ },
+ {
+  "id": "R20",
+  "name": "Nr. 20",
+  "type": "simplu",
+  "hex": "#b0bce0",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r20.jpg"
+ },
+ {
+  "id": "R21",
+  "name": "Nr. 21",
+  "type": "simplu",
+  "hex": "#11b8a4",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r21.jpg"
+ },
+ {
+  "id": "R22",
+  "name": "Nr. 22",
+  "type": "simplu",
+  "hex": "#f5d7a5",
+  "family": "Alb & crem",
+  "image": "img/culori/r22.jpg"
+ },
+ {
+  "id": "R23",
+  "name": "Nr. 23",
+  "type": "simplu",
+  "hex": "#91b109",
+  "family": "Verde",
+  "image": "img/culori/r23.jpg"
+ },
+ {
+  "id": "R24",
+  "name": "Nr. 24",
+  "type": "simplu",
+  "hex": "#956394",
+  "family": "Mov",
+  "image": "img/culori/r24.jpg"
+ },
+ {
+  "id": "R25",
+  "name": "Nr. 25",
+  "type": "simplu",
+  "hex": "#e63463",
+  "family": "Roz",
+  "image": "img/culori/r25.jpg"
+ },
+ {
+  "id": "R26",
+  "name": "Nr. 26",
+  "type": "simplu",
+  "hex": "#b3b0a8",
+  "family": "Alb & crem",
+  "image": "img/culori/r26.jpg"
+ },
+ {
+  "id": "R27",
+  "name": "Nr. 27",
+  "type": "simplu",
+  "hex": "#f9c605",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r27.jpg"
+ },
+ {
+  "id": "R28",
+  "name": "Nr. 28",
+  "type": "simplu",
+  "hex": "#fa9c04",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r28.jpg"
+ },
+ {
+  "id": "R29",
+  "name": "Nr. 29",
+  "type": "simplu",
+  "hex": "#112013",
+  "family": "Verde",
+  "image": "img/culori/r29.jpg"
+ },
+ {
+  "id": "R30",
+  "name": "Nr. 30",
+  "type": "simplu",
+  "hex": "#c5a9c6",
+  "family": "Mov",
+  "image": "img/culori/r30.jpg"
+ },
+ {
+  "id": "R31",
+  "name": "Nr. 31",
+  "type": "simplu",
+  "hex": "#fa7e34",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r31.jpg"
+ },
+ {
+  "id": "R32",
+  "name": "Nr. 32",
+  "type": "simplu",
+  "hex": "#521d7c",
+  "family": "Mov",
+  "image": "img/culori/r32.jpg"
+ },
+ {
+  "id": "R33",
+  "name": "Nr. 33",
+  "type": "simplu",
+  "hex": "#d83157",
+  "family": "Roșu",
+  "image": "img/culori/r33.jpg"
+ },
+ {
+  "id": "R34",
+  "name": "Nr. 34",
+  "type": "simplu",
+  "hex": "#ba82c4",
+  "family": "Mov",
+  "image": "img/culori/r34.jpg"
+ },
+ {
+  "id": "R35",
+  "name": "Nr. 35",
+  "type": "simplu",
+  "hex": "#b4da48",
+  "family": "Verde",
+  "image": "img/culori/r35.jpg"
+ },
+ {
+  "id": "R36",
+  "name": "Nr. 36",
+  "type": "simplu",
+  "hex": "#d93157",
+  "family": "Roșu",
+  "image": "img/culori/r36.jpg"
+ },
+ {
+  "id": "R37",
+  "name": "Nr. 37",
+  "type": "simplu",
+  "hex": "#c29ccf",
+  "family": "Mov",
+  "image": "img/culori/r37.jpg"
+ },
+ {
+  "id": "R38",
+  "name": "Nr. 38",
+  "type": "simplu",
+  "hex": "#add75d",
+  "family": "Verde",
+  "image": "img/culori/r38.jpg"
+ },
+ {
+  "id": "R39",
+  "name": "Nr. 39",
+  "type": "simplu",
+  "hex": "#376e30",
+  "family": "Verde",
+  "image": "img/culori/r39.jpg"
+ },
+ {
+  "id": "R40",
+  "name": "Nr. 40",
+  "type": "simplu",
+  "hex": "#809533",
+  "family": "Verde",
+  "image": "img/culori/r40.jpg"
+ },
+ {
+  "id": "R41",
+  "name": "Nr. 41",
+  "type": "simplu",
+  "hex": "#9fd0cf",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r41.jpg"
+ },
+ {
+  "id": "R42",
+  "name": "Nr. 42",
+  "type": "simplu",
+  "hex": "#46979f",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r42.jpg"
+ },
+ {
+  "id": "R43",
+  "name": "Nr. 43",
+  "type": "simplu",
+  "hex": "#e4c8bd",
+  "family": "Roz",
+  "image": "img/culori/r43.jpg"
+ },
+ {
+  "id": "R44",
+  "name": "Nr. 44",
+  "type": "simplu",
+  "hex": "#be778b",
+  "family": "Roz",
+  "image": "img/culori/r44.jpg"
+ },
+ {
+  "id": "R45",
+  "name": "Nr. 45",
+  "type": "simplu",
+  "hex": "#eaccd0",
+  "family": "Roz",
+  "image": "img/culori/r45.jpg"
+ },
+ {
+  "id": "R46",
+  "name": "Nr. 46",
+  "type": "simplu",
+  "hex": "#d83879",
+  "family": "Roz",
+  "image": "img/culori/r46.jpg"
+ },
+ {
+  "id": "R47",
+  "name": "Nr. 47",
+  "type": "simplu",
+  "hex": "#e2a5a7",
+  "family": "Roz",
+  "image": "img/culori/r47.jpg"
+ },
+ {
+  "id": "R48",
+  "name": "Nr. 48",
+  "type": "simplu",
+  "hex": "#e38cb1",
+  "family": "Roz",
+  "image": "img/culori/r48.jpg"
+ },
+ {
+  "id": "R49",
+  "name": "Nr. 49",
+  "type": "simplu",
+  "hex": "#c01d1c",
+  "family": "Roșu",
+  "image": "img/culori/r49.jpg"
+ },
+ {
+  "id": "R50",
+  "name": "Nr. 50",
+  "type": "simplu",
+  "hex": "#f4a766",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r50.jpg"
+ },
+ {
+  "id": "R51",
+  "name": "Nr. 51",
+  "type": "simplu",
+  "hex": "#d94a2c",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r51.jpg"
+ },
+ {
+  "id": "R52",
+  "name": "Nr. 52",
+  "type": "simplu",
+  "hex": "#0a0a0c",
+  "family": "Negru",
+  "image": "img/culori/r52.jpg"
+ },
+ {
+  "id": "R53",
+  "name": "Nr. 53",
+  "type": "simplu",
+  "hex": "#4b1e86",
+  "family": "Mov",
+  "image": "img/culori/r53.jpg"
+ },
+ {
+  "id": "R54",
+  "name": "Nr. 54",
+  "type": "simplu",
+  "hex": "#9c84e5",
+  "family": "Mov",
+  "image": "img/culori/r54.jpg"
+ },
+ {
+  "id": "R55",
+  "name": "Nr. 55",
+  "type": "simplu",
+  "hex": "#745972",
+  "family": "Mov",
+  "image": "img/culori/r55.jpg"
+ },
+ {
+  "id": "R56",
+  "name": "Nr. 56",
+  "type": "simplu",
+  "hex": "#221121",
+  "family": "Mov",
+  "image": "img/culori/r56.jpg"
+ },
+ {
+  "id": "R57",
+  "name": "Nr. 57",
+  "type": "simplu",
+  "hex": "#4e254c",
+  "family": "Mov",
+  "image": "img/culori/r57.jpg"
+ },
+ {
+  "id": "R58",
+  "name": "Nr. 58",
+  "type": "simplu",
+  "hex": "#8e5ac4",
+  "family": "Mov",
+  "image": "img/culori/r58.jpg"
+ },
+ {
+  "id": "R59",
+  "name": "Nr. 59",
+  "type": "simplu",
+  "hex": "#b4a4b5",
+  "family": "Mov",
+  "image": "img/culori/r59.jpg"
+ },
+ {
+  "id": "R60",
+  "name": "Nr. 60",
+  "type": "simplu",
+  "hex": "#b7a1db",
+  "family": "Mov",
+  "image": "img/culori/r60.jpg"
+ },
+ {
+  "id": "R61",
+  "name": "Nr. 61",
+  "type": "simplu",
+  "hex": "#dcd7b4",
+  "family": "Alb & crem",
+  "image": "img/culori/r61.jpg"
+ },
+ {
+  "id": "R62",
+  "name": "Nr. 62",
+  "type": "simplu",
+  "hex": "#aa3e58",
+  "family": "Roșu",
+  "image": "img/culori/r62.jpg"
+ },
+ {
+  "id": "R63",
+  "name": "Nr. 63",
+  "type": "simplu",
+  "hex": "#f2e670",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r63.jpg"
+ },
+ {
+  "id": "R64",
+  "name": "Nr. 64",
+  "type": "simplu",
+  "hex": "#f2a33c",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r64.jpg"
+ },
+ {
+  "id": "R65",
+  "name": "Nr. 65",
+  "type": "simplu",
+  "hex": "#ecc044",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r65.jpg"
+ },
+ {
+  "id": "R66",
+  "name": "Nr. 66",
+  "type": "simplu",
+  "hex": "#dcd7b4",
+  "family": "Alb & crem",
+  "image": "img/culori/r66.jpg"
+ },
+ {
+  "id": "R67",
+  "name": "Nr. 67",
+  "type": "simplu",
+  "hex": "#aa3e58",
+  "family": "Roșu",
+  "image": "img/culori/r67.jpg"
+ },
+ {
+  "id": "R68",
+  "name": "Nr. 68",
+  "type": "simplu",
+  "hex": "#f2e670",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r68.jpg"
+ },
+ {
+  "id": "R69",
+  "name": "Nr. 69",
+  "type": "simplu",
+  "hex": "#f2a33c",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r69.jpg"
+ },
+ {
+  "id": "R70",
+  "name": "Nr. 70",
+  "type": "simplu",
+  "hex": "#ecc044",
+  "family": "Galben & portocaliu",
+  "image": "img/culori/r70.jpg"
+ },
+ {
+  "id": "R71",
+  "name": "Nr. 71",
+  "type": "simplu",
+  "hex": "#bd7e77",
+  "family": "Roz",
+  "image": "img/culori/r71.jpg"
+ },
+ {
+  "id": "R72",
+  "name": "Nr. 72",
+  "type": "simplu",
+  "hex": "#74abaa",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r72.jpg"
+ },
+ {
+  "id": "R73",
+  "name": "Nr. 73",
+  "type": "simplu",
+  "hex": "#eacd8a",
+  "family": "Alb & crem",
+  "image": "img/culori/r73.jpg"
+ },
+ {
+  "id": "R74",
+  "name": "Nr. 74",
+  "type": "simplu",
+  "hex": "#8f4659",
+  "family": "Roz",
+  "image": "img/culori/r74.jpg"
+ },
+ {
+  "id": "R75",
+  "name": "Nr. 75",
+  "type": "simplu",
+  "hex": "#acb5cb",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r75.jpg"
+ },
+ {
+  "id": "R76",
+  "name": "Nr. 76",
+  "type": "simplu",
+  "hex": "#6e87da",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r76.jpg"
+ },
+ {
+  "id": "R77",
+  "name": "Nr. 77",
+  "type": "simplu",
+  "hex": "#111a96",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r77.jpg"
+ },
+ {
+  "id": "R78",
+  "name": "Nr. 78",
+  "type": "simplu",
+  "hex": "#2a54be",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r78.jpg"
+ },
+ {
+  "id": "R79",
+  "name": "Nr. 79",
+  "type": "simplu",
+  "hex": "#d95075",
+  "family": "Roz",
+  "image": "img/culori/r79.jpg"
+ },
+ {
+  "id": "R80",
+  "name": "Nr. 80",
+  "type": "simplu",
+  "hex": "#328bc8",
+  "family": "Albastru & turcoaz",
+  "image": "img/culori/r80.jpg"
+ },
+ {
+  "id": "B1",
+  "name": "Bicolor nr. 1",
+  "type": "bicolor",
+  "hex": "#586fbe",
+  "family": "Bicolor",
+  "image": "img/culori/b01.jpg"
+ },
+ {
+  "id": "B2",
+  "name": "Bicolor nr. 2",
+  "type": "bicolor",
+  "hex": "#f1c5a3",
+  "family": "Bicolor",
+  "image": "img/culori/b02.jpg"
+ },
+ {
+  "id": "B3",
+  "name": "Bicolor nr. 3",
+  "type": "bicolor",
+  "hex": "#43aca2",
+  "family": "Bicolor",
+  "image": "img/culori/b03.jpg"
+ },
+ {
+  "id": "B4",
+  "name": "Bicolor nr. 4",
+  "type": "bicolor",
+  "hex": "#b75673",
+  "family": "Bicolor",
+  "image": "img/culori/b04.jpg"
+ },
+ {
+  "id": "B5",
+  "name": "Bicolor nr. 5",
+  "type": "bicolor",
+  "hex": "#ba7f7d",
+  "family": "Bicolor",
+  "image": "img/culori/b05.jpg"
+ },
+ {
+  "id": "B6",
+  "name": "Bicolor nr. 6",
+  "type": "bicolor",
+  "hex": "#e95315",
+  "family": "Bicolor",
+  "image": "img/culori/b06.jpg"
+ },
+ {
+  "id": "B7",
+  "name": "Bicolor nr. 7",
+  "type": "bicolor",
+  "hex": "#ba7f7d",
+  "family": "Bicolor",
+  "image": "img/culori/b07.jpg"
+ },
+ {
+  "id": "B8",
+  "name": "Bicolor nr. 8",
+  "type": "bicolor",
+  "hex": "#b75673",
+  "family": "Bicolor",
+  "image": "img/culori/b08.jpg"
+ },
+ {
+  "id": "B9",
+  "name": "Bicolor nr. 9",
+  "type": "bicolor",
+  "hex": "#43aca2",
+  "family": "Bicolor",
+  "image": "img/culori/b09.jpg"
+ },
+ {
+  "id": "B10",
+  "name": "Bicolor nr. 10",
+  "type": "bicolor",
+  "hex": "#663b5b",
+  "family": "Bicolor",
+  "image": "img/culori/b10.jpg"
+ },
+ {
+  "id": "B11",
+  "name": "Bicolor nr. 11",
+  "type": "bicolor",
+  "hex": "#5b2045",
+  "family": "Bicolor",
+  "image": "img/culori/b11.jpg"
+ },
+ {
+  "id": "B12",
+  "name": "Bicolor nr. 12",
+  "type": "bicolor",
+  "hex": "#ba619c",
+  "family": "Bicolor",
+  "image": "img/culori/b12.jpg"
+ },
+ {
+  "id": "B13",
+  "name": "Bicolor nr. 13",
+  "type": "bicolor",
+  "hex": "#d63a47",
+  "family": "Bicolor",
+  "image": "img/culori/b13.jpg"
+ },
+ {
+  "id": "B14",
+  "name": "Bicolor nr. 14",
+  "type": "bicolor",
+  "hex": "#df66a2",
+  "family": "Bicolor",
+  "image": "img/culori/b14.jpg"
  }
 ]
