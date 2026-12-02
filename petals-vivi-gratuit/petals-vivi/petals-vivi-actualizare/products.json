@@ -1,0 +1,939 @@
+[
+ {
+  "id": "dulce-roz",
+  "name": "Dulce Roz",
+  "short": "Trandafiri roz, roz pal și albi amestecați, în ambalaj roz transparent cu fluturi.",
+  "description": "Trandafiri roz, roz pal și albi amestecați, în ambalaj roz transparent cu fluturi. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/dulce-roz.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Roz",
+   "Roz pal",
+   "Alb"
+  ],
+  "wrap": "Roz transparent cu fluturi",
+  "accessories": [
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "8 Martie",
+   "Doar așa"
+  ],
+  "style": [
+   "Delicat"
+  ],
+  "forWho": [
+   "Mama, sora sau prietena",
+   "Cine iubește culorile pastelate"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "fucsia-plus-roz",
+  "name": "Fucsia cu pluș roz",
+  "short": "Trandafiri fucsia cu o inimă de trandafiri albi.",
+  "description": "Trandafiri fucsia cu o inimă de trandafiri albi, un pluș roz și un card cu cod QR pentru un mesaj special. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/fucsia-plus-roz.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Fucsia",
+   "Alb"
+  ],
+  "wrap": "Alb transparent cu imprimeu",
+  "accessories": [
+   "Pluș roz",
+   "Card cu cod QR",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Aniversare",
+   "Doar așa"
+  ],
+  "style": [
+   "Jucăuș"
+  ],
+  "forWho": [
+   "O persoană veselă și jucăușă",
+   "Prietena cea mai bună"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [
+   "Cu pluș"
+  ],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "fucsia-fluturi-argintii",
+  "name": "Fucsia cu fluturi argintii",
+  "short": "Trandafiri fucsia cu trandafiri albi, fluturi argintii și ambalaj piersică cu alb.",
+  "description": "Trandafiri fucsia cu trandafiri albi, fluturi argintii și ambalaj piersică cu alb. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/fucsia-fluturi-argintii.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Fucsia",
+   "Alb"
+  ],
+  "wrap": "Piersică și alb",
+  "accessories": [
+   "Fluturi argintii",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "8 Martie",
+   "Aniversare"
+  ],
+  "style": [
+   "Elegant",
+   "Delicat"
+  ],
+  "forWho": [
+   "Cineva pe care vrei să-l impresionezi",
+   "O aniversare importantă",
+   "Mama, sora sau prietena"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "zmeura",
+  "name": "Zmeură",
+  "short": "Trandafiri în nuanță de zmeură, cu fluturi argintii și ambalaj roz cu model.",
+  "description": "Trandafiri în nuanță de zmeură, cu fluturi argintii și ambalaj roz cu model. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/zmeura.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Zmeură"
+  ],
+  "wrap": "Roz cu model",
+  "accessories": [
+   "Fluturi argintii",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Aniversare",
+   "Valentine's Day",
+   "Doar așa"
+  ],
+  "style": [
+   "Romantic"
+  ],
+  "forWho": [
+   "Partenera ta",
+   "Un gest romantic"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "duo-plusuri-mov",
+  "name": "Duo cu plușuri",
+  "short": "Trandafiri mov și roz cu două plușuri, unul albastru și unul roz, în ambalaj mov.",
+  "description": "Trandafiri mov și roz cu două plușuri, unul albastru și unul roz, în ambalaj mov. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/duo-plusuri-mov.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Mov",
+   "Roz"
+  ],
+  "wrap": "Mov",
+  "accessories": [
+   "Două plușuri",
+   "Fluture argintiu",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Valentine's Day",
+   "Doar așa"
+  ],
+  "style": [
+   "Jucăuș"
+  ],
+  "forWho": [
+   "O persoană veselă și jucăușă",
+   "Prietena cea mai bună"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [
+   "Cu pluș"
+  ],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "curcubeu-lila",
+  "name": "Curcubeu Lila",
+  "short": "Trandafiri lila cu trei trandafiri curcubeu în centru.",
+  "description": "Trandafiri lila cu trei trandafiri curcubeu în centru, în ambalaj alb cu margine aurie și fundă lila. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/curcubeu-lila.jpg"
+  ],
+  "size": "Mediu",
+  "colors": [
+   "Lila",
+   "Curcubeu"
+  ],
+  "wrap": "Alb cu margine aurie, fundă lila",
+  "accessories": [
+   "Trandafiri curcubeu",
+   "Strasuri",
+   "Fundă"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "8 Martie",
+   "Mulțumire"
+  ],
+  "style": [
+   "Delicat",
+   "Modern"
+  ],
+  "forWho": [
+   "Mama, sora sau prietena",
+   "Cine iubește culorile pastelate",
+   "Cine iubește lucrurile deosebite"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "albastru-plus",
+  "name": "Albastru cu pluș",
+  "short": "Trandafiri albastru regal cu un pluș albastru, în ambalaj alb cu fundă.",
+  "description": "Trandafiri albastru regal cu un pluș albastru, în ambalaj alb cu fundă. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/albastru-plus.jpg"
+  ],
+  "size": "Mediu",
+  "colors": [
+   "Albastru"
+  ],
+  "wrap": "Alb cu fundă lila",
+  "accessories": [
+   "Pluș albastru",
+   "Strasuri",
+   "Fundă"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Doar așa"
+  ],
+  "style": [
+   "Jucăuș"
+  ],
+  "forWho": [
+   "O persoană veselă și jucăușă",
+   "Prietena cea mai bună"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [
+   "Cu pluș"
+  ],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "inima-roz",
+  "name": "Inimă Roz",
+  "short": "Trandafiri fucsia cu o inimă de trandafiri roz, fluturi aurii și ambalaj alb.",
+  "description": "Trandafiri fucsia cu o inimă de trandafiri roz, fluturi aurii și ambalaj alb. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/inima-roz.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Fucsia",
+   "Roz"
+  ],
+  "wrap": "Alb transparent",
+  "accessories": [
+   "Fluturi aurii",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Valentine's Day",
+   "Aniversare",
+   "Zi de naștere"
+  ],
+  "style": [
+   "Romantic"
+  ],
+  "forWho": [
+   "Partenera ta",
+   "Un gest romantic"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "la-multi-ani-mami",
+  "name": "La mulți ani, mami",
+  "short": "Trandafiri fucsia cu panglica „La mulți ani, mami!”, fluturi roz și ambalaj negru-alb.",
+  "description": "Trandafiri fucsia cu panglica „La mulți ani, mami!”, fluturi roz și ambalaj negru-alb. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/la-multi-ani-mami.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Fucsia"
+  ],
+  "wrap": "Negru și alb cu text",
+  "accessories": [
+   "Panglică cu mesaj",
+   "Fluturi roz",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Ziua mamei",
+   "8 Martie"
+  ],
+  "style": [
+   "Personalizat",
+   "Modern"
+  ],
+  "forWho": [
+   "Oricine vrei să primească un mesaj doar pentru el/ea",
+   "Cine iubește lucrurile deosebite"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [
+   "Mesaj personalizat"
+  ],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "fucsia-delicat",
+  "name": "Fucsia Delicat",
+  "short": "Trandafiri fucsia încadrați de trandafiri roz.",
+  "description": "Trandafiri fucsia încadrați de trandafiri roz, cu fluturi argintii și ambalaj roz cu dantelă. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/fucsia-delicat.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Fucsia",
+   "Roz"
+  ],
+  "wrap": "Roz cu dantelă",
+  "accessories": [
+   "Fluturi argintii",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "8 Martie",
+   "Doar așa"
+  ],
+  "style": [
+   "Delicat"
+  ],
+  "forWho": [
+   "Mama, sora sau prietena",
+   "Cine iubește culorile pastelate"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "roz-prafuit",
+  "name": "Roz Prăfuit",
+  "short": "Trandafiri roz prăfuit cu trandafiri albi în centru și un fluture argintiu mare.",
+  "description": "Trandafiri roz prăfuit cu trandafiri albi în centru și un fluture argintiu mare, în ambalaj roz. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/roz-prafuit.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Roz prăfuit",
+   "Alb"
+  ],
+  "wrap": "Roz",
+  "accessories": [
+   "Fluture argintiu",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Aniversare",
+   "Mulțumire",
+   "Zi de naștere"
+  ],
+  "style": [
+   "Elegant",
+   "Delicat"
+  ],
+  "forWho": [
+   "Cineva pe care vrei să-l impresionezi",
+   "O aniversare importantă",
+   "Mama, sora sau prietena"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "curcubeu",
+  "name": "Curcubeu",
+  "short": "Trandafiri curcubeu în toate culorile, în ambalaj alb cu margine aurie.",
+  "description": "Trandafiri curcubeu în toate culorile, în ambalaj alb cu margine aurie. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/curcubeu.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Curcubeu"
+  ],
+  "wrap": "Alb cu margine aurie",
+  "accessories": [
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Doar așa",
+   "Mulțumire"
+  ],
+  "style": [
+   "Jucăuș",
+   "Modern"
+  ],
+  "forWho": [
+   "O persoană veselă și jucăușă",
+   "Prietena cea mai bună",
+   "Cine iubește lucrurile deosebite"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [
+   "Curcubeu"
+  ],
+  "price": null,
+  "featured": true
+ },
+ {
+  "id": "tiffany",
+  "name": "Tiffany",
+  "short": "Trandafiri tiffany cu un fluture argintiu, în ambalaj alb.",
+  "description": "Trandafiri tiffany cu un fluture argintiu, în ambalaj alb. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/tiffany.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Tiffany"
+  ],
+  "wrap": "Alb transparent",
+  "accessories": [
+   "Fluture argintiu",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Mulțumire",
+   "Doar așa"
+  ],
+  "style": [
+   "Delicat",
+   "Modern"
+  ],
+  "forWho": [
+   "Mama, sora sau prietena",
+   "Cine iubește culorile pastelate",
+   "Cine iubește lucrurile deosebite"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "rosu-modern",
+  "name": "Roșu Modern",
+  "short": "Trandafiri roșii cu fluturi aurii, în ambalaj negru-alb cu text.",
+  "description": "Trandafiri roșii cu fluturi aurii, în ambalaj negru-alb cu text. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/rosu-modern.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Roșu"
+  ],
+  "wrap": "Negru și alb cu text",
+  "accessories": [
+   "Fluturi aurii",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Valentine's Day",
+   "Aniversare"
+  ],
+  "style": [
+   "Romantic",
+   "Modern"
+  ],
+  "forWho": [
+   "Partenera ta",
+   "Un gest romantic",
+   "Cine iubește lucrurile deosebite"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "red-passion",
+  "name": "Red Passion",
+  "short": "Trandafiri roșii cu strasuri, fluture auriu și ambalaj negru cu inimioare și „love”.",
+  "description": "Trandafiri roșii cu strasuri, fluture auriu și ambalaj negru cu inimioare și „love”. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/red-passion.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Roșu"
+  ],
+  "wrap": "Negru cu inimioare și „love”",
+  "accessories": [
+   "Fluture auriu",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Valentine's Day",
+   "Aniversare",
+   "Doar așa"
+  ],
+  "style": [
+   "Romantic",
+   "Clasic"
+  ],
+  "forWho": [
+   "Partenera ta",
+   "Un gest romantic",
+   "Cine iubește roșul clasic"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "royal-love",
+  "name": "Royal Love",
+  "short": "Inimă de trandafiri roșii încadrată de trandafiri albi.",
+  "description": "Inimă de trandafiri roșii încadrată de trandafiri albi, cu fluturi aurii și ambalaj negru cu margine aurie. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/royal-love.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Roșu",
+   "Alb"
+  ],
+  "wrap": "Negru cu margine aurie",
+  "accessories": [
+   "Fluturi aurii",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Aniversare",
+   "Valentine's Day",
+   "Cerere în căsătorie"
+  ],
+  "style": [
+   "Romantic",
+   "Elegant"
+  ],
+  "forWho": [
+   "Partenera ta",
+   "Un gest romantic",
+   "Cineva pe care vrei să-l impresionezi"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": true
+ },
+ {
+  "id": "fluture-roz",
+  "name": "Fluture Roz",
+  "short": "Trandafiri fucsia cu trandafiri albi în centru și un fluture roz.",
+  "description": "Trandafiri fucsia cu trandafiri albi în centru și un fluture roz, în ambalaj roz cu fluturi. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/fluture-roz.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Fucsia",
+   "Alb"
+  ],
+  "wrap": "Roz cu fluturi",
+  "accessories": [
+   "Fluture roz",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "8 Martie",
+   "Doar așa"
+  ],
+  "style": [
+   "Delicat",
+   "Jucăuș"
+  ],
+  "forWho": [
+   "Mama, sora sau prietena",
+   "Cine iubește culorile pastelate",
+   "O persoană veselă și jucăușă"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "silver-butterfly",
+  "name": "Silver Butterfly",
+  "short": "Trandafiri roșii cu un fluture argintiu, în ambalaj negru „love”.",
+  "description": "Trandafiri roșii cu un fluture argintiu, în ambalaj negru „love”. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/silver-butterfly.jpg"
+  ],
+  "size": "Mediu",
+  "colors": [
+   "Roșu"
+  ],
+  "wrap": "Negru cu „love”",
+  "accessories": [
+   "Fluture argintiu",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Valentine's Day",
+   "Aniversare",
+   "Doar așa"
+  ],
+  "style": [
+   "Romantic",
+   "Modern"
+  ],
+  "forWho": [
+   "Partenera ta",
+   "Un gest romantic",
+   "Cine iubește lucrurile deosebite"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "mesaj-personalizat",
+  "name": "Buchet cu mesaj personalizat",
+  "short": "Trandafiri roz cu panglică pe care scriem mesajul tău și fluturi aurii, în ambalaj roz.",
+  "description": "Trandafiri roz cu panglică pe care scriem mesajul tău și fluturi aurii, în ambalaj roz. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/mesaj-personalizat.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Roz"
+  ],
+  "wrap": "Roz",
+  "accessories": [
+   "Panglică cu mesaj",
+   "Fluturi aurii",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Aniversare",
+   "8 Martie"
+  ],
+  "style": [
+   "Personalizat",
+   "Delicat"
+  ],
+  "forWho": [
+   "Oricine vrei să primească un mesaj doar pentru el/ea",
+   "Mama, sora sau prietena",
+   "Cine iubește culorile pastelate"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [
+   "Mesaj personalizat"
+  ],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "rosu-clasic",
+  "name": "Roșu Clasic",
+  "short": "Trandafiri roșii cu strasuri, în ambalaj vișiniu transparent.",
+  "description": "Trandafiri roșii cu strasuri, în ambalaj vișiniu transparent. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/rosu-clasic.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Roșu"
+  ],
+  "wrap": "Vișiniu transparent",
+  "accessories": [
+   "Strasuri"
+  ],
+  "occasions": [
+   "Valentine's Day",
+   "Aniversare",
+   "Cerere în căsătorie"
+  ],
+  "style": [
+   "Romantic",
+   "Clasic"
+  ],
+  "forWho": [
+   "Partenera ta",
+   "Un gest romantic",
+   "Cine iubește roșul clasic"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [],
+  "price": null,
+  "featured": false
+ },
+ {
+  "id": "teddy-love",
+  "name": "Teddy Love",
+  "short": "Trandafiri portocalii înconjurați de trandafiri ivoire.",
+  "description": "Trandafiri portocalii înconjurați de trandafiri ivoire, cu un ursuleț croșetat și ambalaj crem. Exemplu de buchet realizat – îl facem pe comandă, în culorile și mărimea dorite.",
+  "images": [
+   "img/b/teddy-love.jpg"
+  ],
+  "size": "Mare",
+  "colors": [
+   "Portocaliu",
+   "Ivoire"
+  ],
+  "wrap": "Crem „You are loved”",
+  "accessories": [
+   "Ursuleț croșetat",
+   "Fluture argintiu",
+   "Strasuri"
+  ],
+  "occasions": [
+   "Zi de naștere",
+   "Mulțumire",
+   "Doar așa"
+  ],
+  "style": [
+   "Jucăuș",
+   "Tandru"
+  ],
+  "forWho": [
+   "O persoană veselă și jucăușă",
+   "Prietena cea mai bună",
+   "Cineva drag, pentru un gest tandru"
+  ],
+  "notFor": [
+   "Cine vrea flori naturale – acestea sunt decorative, din săpun"
+  ],
+  "benefits": [
+   "Lucrat manual",
+   "Nu se ofilește",
+   "Personalizabil în orice culoare",
+   "Cadou de păstrat"
+  ],
+  "badges": [
+   "Cu ursuleț"
+  ],
+  "price": null,
+  "featured": true
+ }
+]
